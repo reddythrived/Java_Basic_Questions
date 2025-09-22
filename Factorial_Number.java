@@ -1,0 +1,17 @@
+package Java_Basic_Questions;
+
+import java.util.Scanner;
+
+public class Factorial_Number {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter the value : ");
+		int n = sc.nextInt();
+		int product = 1;
+		for(int i=1;i<=n;i++) {
+			product *= i;
+		}
+		System.out.println("Factorial of "+n+" is "+product);
+	}
+
+}
